@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-labelledby="title description">
+  <title id="title">AND gate input and output example</title>
+  <desc id="description">Input A is 1 and input B is 0. The AND gate output Y is 0.</desc>
+  <rect width="640" height="260" rx="12" fill="#F9F5E9"/>
+  <g font-family="system-ui, sans-serif" font-size="24" font-weight="650" fill="#263028">
+    <rect x="22" y="58" width="132" height="54" rx="8" fill="#E8EEE8" stroke="#2E513F" stroke-width="3"/>
+    <text x="88" y="93" text-anchor="middle">A = 1</text>
+    <rect x="22" y="148" width="132" height="54" rx="8" fill="#E8EEE8" stroke="#2E513F" stroke-width="3"/>
+    <text x="88" y="183" text-anchor="middle">B = 0</text>
+    <path d="M154 85h94M154 175h94" fill="none" stroke="#263028" stroke-width="4"/>
+    <path d="M248 55h45a75 75 0 0 1 0 150h-45z" fill="#E8EEE8" stroke="#2E513F" stroke-width="4"/>
+    <text x="287" y="137" text-anchor="middle" font-size="20">AND</text>
+    <path d="M368 130h86" fill="none" stroke="#263028" stroke-width="4"/>
+    <rect x="454" y="103" width="150" height="54" rx="8" fill="#F3E6E0" stroke="#873B2B" stroke-width="3"/>
+    <text x="529" y="138" text-anchor="middle">Y = 0</text>
+  </g>
+</svg>

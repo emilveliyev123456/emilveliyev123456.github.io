@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title description">
+  <title id="title">Illustrative robot movement sequence</title>
+  <desc id="description">A sample three-command sequence: move forward, turn, then move forward.</desc>
+  <rect width="720" height="300" rx="12" fill="#F9F5E9"/>
+  <g font-family="system-ui, sans-serif" fill="#263028">
+    <g>
+      <rect x="16" y="54" width="204" height="194" rx="10" fill="#E8EEE8" stroke="#2E513F" stroke-width="3"/>
+      <circle cx="50" cy="78" r="20" fill="#2E513F"/>
+      <text x="50" y="86" text-anchor="middle" font-size="22" font-weight="700" fill="#F9F5E9">1</text>
+      <text x="132" y="103" text-anchor="middle" font-size="22" font-weight="700">FORWARD</text>
+      <rect x="75" y="125" width="72" height="58" rx="12" fill="#F9F5E9" stroke="#263028" stroke-width="4"/>
+      <circle cx="91" cy="190" r="9" fill="#263028"/>
+      <circle cx="131" cy="190" r="9" fill="#263028"/>
+      <path d="M111 169v-23m-9 10 9-10 9 10" fill="none" stroke="#873B2B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="118" y="226" text-anchor="middle" font-size="19">Move ahead</text>
+    </g>
+    <path d="M226 150h22m-9-9 9 9-9 9" fill="none" stroke="#873B2B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <rect x="258" y="54" width="204" height="194" rx="10" fill="#E8EEE8" stroke="#2E513F" stroke-width="3"/>
+      <circle cx="292" cy="78" r="20" fill="#2E513F"/>
+      <text x="292" y="86" text-anchor="middle" font-size="22" font-weight="700" fill="#F9F5E9">2</text>
+      <text x="374" y="103" text-anchor="middle" font-size="22" font-weight="700">TURN</text>
+      <rect x="324" y="125" width="72" height="58" rx="12" fill="#F9F5E9" stroke="#263028" stroke-width="4"/>
+      <circle cx="340" cy="190" r="9" fill="#263028"/>
+      <circle cx="380" cy="190" r="9" fill="#263028"/>
+      <path d="M358 163a20 20 0 0 1 17-17m-11-3 11 3-3 11" fill="none" stroke="#873B2B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="360" y="226" text-anchor="middle" font-size="19">Change direction</text>
+    </g>
+    <path d="M468 150h22m-9-9 9 9-9 9" fill="none" stroke="#873B2B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <rect x="500" y="54" width="204" height="194" rx="10" fill="#F3E6E0" stroke="#873B2B" stroke-width="3"/>
+      <circle cx="534" cy="78" r="20" fill="#873B2B"/>
+      <text x="534" y="86" text-anchor="middle" font-size="22" font-weight="700" fill="#F9F5E9">3</text>
+      <text x="616" y="103" text-anchor="middle" font-size="22" font-weight="700">FORWARD</text>
+      <rect x="566" y="125" width="72" height="58" rx="12" fill="#F9F5E9" stroke="#263028" stroke-width="4"/>
+      <circle cx="582" cy="190" r="9" fill="#263028"/>
+      <circle cx="622" cy="190" r="9" fill="#263028"/>
+      <path d="M602 169v-23m-9 10 9-10 9 10" fill="none" stroke="#873B2B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="602" y="226" text-anchor="middle" font-size="19">Move ahead</text>
+    </g>
+  </g>
+</svg>
