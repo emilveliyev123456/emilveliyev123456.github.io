@@ -19,16 +19,63 @@
     </header>
     <main id="main-content">
       <h1>About Emil</h1>
-      <p>
-        I’m a student interested in design, technology, and creative
-        problem-solving. I particularly enjoy visual design and creating
-        simple, user-friendly interfaces.
-      </p>
-      <h2>What I’m learning</h2>
-      <p>
-        I want to improve my programming and web design skills while learning
-        to combine functionality with visual aesthetics.
-      </p>
+      <section aria-labelledby="background">
+        <h2 id="background">Background</h2>
+        <p>
+          I’m a student interested in design, technology, and creative
+          problem-solving. I particularly enjoy visual design and creating
+          simple, user-friendly interfaces.
+        </p>
+      </section>
+      <section aria-labelledby="coursework">
+        <h2 id="coursework">Coursework</h2>
+        <p>
+          In Robotics, I programmed a LEGO robot to perform basic movements.
+        </p>
+      </section>
+      <section aria-labelledby="next-goal">
+        <h2 id="next-goal">Next Goal</h2>
+        <p>
+          I want to improve my programming and web design skills and combine
+          functionality with visual aesthetics.
+        </p>
+      </section>
+      <section class="notes-game" aria-labelledby="sort-my-notes-title">
+        <h2 id="sort-my-notes-title">Sort My Notes</h2>
+        <p id="notes-game-help">
+          Match each note to the notebook tab it belongs to. All three facts
+          are also readable above.
+        </p>
+        <p id="notes-game-fallback">
+          Turn on JavaScript to play this matching activity; the About facts
+          remain available above.
+        </p>
+        <div id="notes-game-controls" hidden>
+          <p class="game-progress" id="notes-progress" aria-live="polite" aria-atomic="true"></p>
+          <div class="game-note" id="notes-card">
+            <p class="game-note-label">Notebook note</p>
+            <p class="game-note-text" id="notes-text"></p>
+          </div>
+          <div
+            class="game-tabs"
+            id="notes-choices"
+            role="group"
+            aria-label="Notebook tabs"
+            aria-describedby="notes-game-help"
+          >
+            <button class="game-choice" type="button" data-category="background">Background</button>
+            <button class="game-choice" type="button" data-category="coursework">Coursework</button>
+            <button class="game-choice" type="button" data-category="next-goal">Next Goal</button>
+          </div>
+          <p class="game-status" id="notes-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          <p class="game-complete" id="notes-complete" hidden></p>
+          <div class="game-actions">
+            <button class="game-action" id="notes-retry" type="button" hidden>Try this note again</button>
+            <button class="game-action" id="notes-next" type="button" disabled>Next note</button>
+            <button class="game-action" id="notes-replay" type="button" hidden>Play again</button>
+          </div>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
       <p>Course Notebook · SITE 1101 Project 04</p>
@@ -37,5 +84,6 @@
         <span>Assignment repository</span>
       </a>
     </footer>
+    <script src="assets/js/about-game.js" defer></script>
   </body>
 </html>
