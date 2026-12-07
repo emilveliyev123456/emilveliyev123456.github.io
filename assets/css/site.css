@@ -37,7 +37,9 @@ a:hover {
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
   outline: 3px solid var(--rust);
   outline-offset: 3px;
 }
@@ -315,7 +317,8 @@ ol {
 .game-choice:disabled,
 .game-action:disabled {
   cursor: not-allowed;
-  opacity: 0.68;
+  background: var(--soft-green);
+  color: var(--ink);
 }
 
 .game-status,
@@ -330,6 +333,218 @@ ol {
   border: 1px solid var(--forest);
   border-radius: 0.25rem;
   background: #fffdf7;
+}
+
+.demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.demo-card {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 0.35rem;
+  background: #fffdf7;
+}
+
+.demo-card h3 {
+  margin-top: 0;
+}
+
+.demo-card p {
+  overflow-wrap: anywhere;
+}
+
+.demo-screenshot {
+  margin: 1.25rem 0;
+}
+
+.demo-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.demo-screenshot figcaption {
+  margin-top: 0.5rem;
+  color: #41483f;
+  font-size: 0.9rem;
+}
+
+.demo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.demo-app {
+  max-width: 48rem;
+  padding: clamp(1rem, 4vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-radius: 0.35rem;
+  background: #fffdf7;
+}
+
+.demo-app h2:first-child {
+  margin-top: 0;
+}
+
+.demo-form {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 38rem;
+}
+
+.demo-field {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 700;
+}
+
+.demo-field input,
+.demo-field select {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.55rem 0.7rem;
+  border: 2px solid var(--forest);
+  border-radius: 0.25rem;
+  background: #fffdf7;
+  color: var(--ink);
+  font: inherit;
+}
+
+.demo-button,
+.quiz-answer {
+  min-height: 2.9rem;
+  padding: 0.55rem 0.8rem;
+  border: 2px solid var(--forest);
+  border-radius: 0.25rem;
+  background: var(--forest);
+  color: var(--paper);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.demo-button:hover:not(:disabled),
+.quiz-answer:hover:not(:disabled) {
+  border-color: var(--rust);
+  background: var(--rust);
+}
+
+.demo-button:disabled,
+.quiz-answer:disabled {
+  cursor: not-allowed;
+}
+
+.demo-button:disabled,
+.quiz-answer:disabled:not(.is-correct):not(.is-incorrect) {
+  background: var(--soft-green);
+  color: var(--ink);
+}
+
+.demo-status {
+  min-height: 1.65em;
+  margin-block: 1rem 0;
+  font-weight: 650;
+}
+
+.task-list {
+  display: grid;
+  gap: 0.65rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 0.25rem;
+  background: var(--paper);
+}
+
+.task-label {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.task-label input {
+  flex: 0 0 auto;
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--forest);
+}
+
+.task-row.is-complete .task-text {
+  color: #41483f;
+  text-decoration: line-through;
+}
+
+.task-remove {
+  flex: 0 0 auto;
+  min-height: 2.5rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--rust);
+  border-radius: 0.25rem;
+  background: #fffdf7;
+  color: var(--rust);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.task-remove:hover {
+  background: var(--rust);
+  color: var(--paper);
+}
+
+.quiz-answers {
+  display: grid;
+  gap: 0.65rem;
+  max-width: 34rem;
+  margin-top: 1rem;
+}
+
+.quiz-answer {
+  text-align: left;
+}
+
+.quiz-answer.is-correct {
+  border-color: var(--forest);
+  background: var(--forest);
+}
+
+.quiz-answer.is-incorrect {
+  border-color: var(--rust);
+  background: var(--rust);
+}
+
+.quiz-progress {
+  color: var(--forest);
+  font-weight: 750;
+}
+
+.converter-result {
+  min-height: 1.7em;
+  margin-top: 1.25rem;
+  padding: 0.75rem;
+  border-left: 0.25rem solid var(--forest);
+  background: var(--soft-green);
+  font-size: 1.1rem;
+  font-weight: 700;
 }
 
 .site-footer {
@@ -395,6 +610,14 @@ ol {
     padding-inline: 0.35rem;
     font-size: 0.95rem;
     overflow-wrap: anywhere;
+  }
+
+  .demo-card {
+    padding: 1rem;
+  }
+
+  .task-row {
+    align-items: flex-start;
   }
 }
 

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>To-Do List | Course Notebook Demo</title>
+    <link rel="stylesheet" href="../../assets/css/site.css">
+    <script src="todo.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <a class="site-name" href="../../index.html">Course Notebook</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../../index.html">Home</a>
+        <a href="../../about.html">About</a>
+        <a href="../../projects.html" aria-current="location">Projects</a>
+      </nav>
+    </header>
+    <main id="main-content">
+      <h1>To-Do List</h1>
+      <p class="intro">A small practice app for adding tasks, checking them off, and removing them.</p>
+      <section class="demo-app" aria-labelledby="todo-heading">
+        <h2 id="todo-heading">My tasks</h2>
+        <form class="demo-form" id="todo-form">
+          <label class="demo-field" for="todo-input">
+            New task
+            <input id="todo-input" name="task" type="text" autocomplete="off">
+          </label>
+          <button class="demo-button" type="submit">Add task</button>
+        </form>
+        <p class="demo-status" id="todo-status" role="status" aria-live="polite" aria-atomic="true">Add a task to get started.</p>
+        <p class="demo-status" id="todo-summary" aria-live="polite" aria-atomic="true">0 open, 0 completed, 0 total.</p>
+        <p id="todo-empty">No tasks yet.</p>
+        <ul class="task-list" id="todo-list" aria-label="Tasks"></ul>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>Course Notebook · SITE 1101 Project 04</p>
+      <a class="repository-link" href="https://github.com/emilveliyev123456/emilveliyev123456.github.io">
+        <img src="../../assets/icons/github-mark.svg" alt="">
+        <span>Assignment repository</span>
+      </a>
+    </footer>
+  </body>
+</html>
